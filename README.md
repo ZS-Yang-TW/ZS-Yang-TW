@@ -117,7 +117,3 @@ If you care about building better ways to teach and learn, let’s connect and m
 * **Chinese** – Native
 * **English** – Professional Working Proficiency
 * **Dutch** – Basic (currently learning)
-
----
-
-Let me know if you'd like this integrated into your GitHub `README.md` or resume template directly!
